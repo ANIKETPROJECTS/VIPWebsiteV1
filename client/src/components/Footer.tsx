@@ -109,7 +109,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3 text-white/80 text-[16px]">
                 <Mail className="w-5 h-5 text-[#3b82f6] shrink-0" />
-                <a href="mailto:vipul@vipnetworks.in" className="hover:text-white transition-colors">vipul@vipnetworks.in</a>
+                <a href="mailto:info@vipnetworks.in" className="hover:text-white transition-colors">info@vipnetworks.in</a>
               </li>
             </ul>
           </div>
