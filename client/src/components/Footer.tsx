@@ -1,5 +1,5 @@
 import { TranslateLink } from "@/components/TranslateLink";
-import logo from "@assets/Untitled_design_1768974869981.png";
+import logo from "@assets/vip_networks_logo_circle_1798553134844.png";
 import facebookIcon from "@assets/facebook_1769417989730.png";
 import whatsappIcon from "@assets/logo_1769417985585.png";
 import linkedinIcon from "@assets/linkedin_1769417993177.png";
