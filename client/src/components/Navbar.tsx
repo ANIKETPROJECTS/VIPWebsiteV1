@@ -2,7 +2,7 @@ import { useLocation } from "wouter";
 import { useState, useEffect } from "react";
 import { Menu, X, Globe, ChevronDown } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import logo from "@assets/vip_networks_logo_circle_1798553134844.png";
+const logo = "/images/vip-networks-logo.png";
 import { TranslateLink } from "@/components/TranslateLink";
 
 const languages = [

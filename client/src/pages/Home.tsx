@@ -6,7 +6,7 @@ import { Footer } from "@/components/Footer";
 import { ServiceCard } from "@/components/ServiceCard";
 import { CheckCircle2, Shield, Network, Zap, Lock, Headset } from "lucide-react";
 import { services } from "@/lib/services-data";
-import logo from "@assets/vip_networks_logo_circle_1798553134844.png";
+const logo = "/images/vip-networks-logo.png";
 import techBot from "@assets/ChatGPT_Image_Feb_22__2026__02_17_46_PM-removebg-preview_1771750118367.png";
 import techVideo from "../assets/videos/background-video.mp4";
 import generatedSecurity from "@assets/generated_images/professional_cctv_surveillance_camera_system.png";
