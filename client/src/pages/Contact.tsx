@@ -31,7 +31,7 @@ export default function Contact() {
     resolver: zodResolver(contactSchema),
     mode: "onChange",
     defaultValues: {
-      service: ""
+      service: "General Inquiry"
     }
   });
 
@@ -53,6 +53,7 @@ export default function Contact() {
   ];
 
   const servicesList = [
+    "General Inquiry",
     "CCTV Surveillance",
     "Fire Detection",
     "Access Control",

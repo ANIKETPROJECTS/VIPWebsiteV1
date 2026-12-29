@@ -22,6 +22,10 @@ export function useSubmitContact() {
            const error = api.contact.submit.responses[500].parse(await res.json());
            throw new Error(error.message);
         }
+        if (res.status === 502) {
+          const error = api.contact.submit.responses[502].parse(await res.json());
+          throw new Error(error.message);
+        }
         throw new Error("Failed to submit message");
       }
 

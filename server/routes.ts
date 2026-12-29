@@ -3,6 +3,7 @@ import type { Server } from "http";
 import { storage } from "./storage";
 import { api } from "@shared/routes";
 import { z } from "zod";
+import { sendContactNotification } from "./email";
 
 export async function registerRoutes(
   httpServer: Server,
@@ -13,6 +14,15 @@ export async function registerRoutes(
     try {
       const input = api.contact.submit.input.parse(req.body);
       const message = await storage.createContactMessage(input);
+      try {
+        await sendContactNotification(input);
+      } catch (emailError) {
+        console.error("Contact request was saved, but email delivery failed:", emailError);
+        return res.status(502).json({
+          message:
+            "Your request was saved, but we couldn't email our team. Please call +91 9326144739 or message us on WhatsApp.",
+        });
+      }
       res.status(201).json(message);
     } catch (err) {
       if (err instanceof z.ZodError) {

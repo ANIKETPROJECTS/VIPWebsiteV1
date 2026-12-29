@@ -21,6 +21,7 @@ export const api = {
         201: z.custom<typeof contactMessages.$inferSelect>(),
         400: errorSchemas.validation,
         500: errorSchemas.internal,
+        502: errorSchemas.internal,
       },
     },
   },
