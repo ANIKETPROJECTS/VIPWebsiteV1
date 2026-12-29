@@ -31,7 +31,7 @@ export function Footer() {
     { icon: facebookIcon, alt: "Facebook", href: "https://www.facebook.com/profile.php?id=61590056023375", image: true },
     { icon: whatsappIcon, alt: "WhatsApp", href: "https://wa.me/919326144739", image: true },
     { icon: linkedinIcon, alt: "LinkedIn", href: "https://www.linkedin.com/in/vip-networks-07928a411/", image: true },
-    { icon: instagramIcon, alt: "Instagram", href: "https://www.instagram.com/_vip_networks/", image: true },
+    { icon: instagramIcon, alt: "Instagram", href: "https://www.instagram.com/vip_networks_?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw==", image: true },
     { icon: xIcon, alt: "X", href: "https://x.com/_VIP_NETWORKS", image: true },
     { icon: BookOpen, alt: "Catalogue", href: "https://catalogue.vipnetworks.in/", image: false },
   ];

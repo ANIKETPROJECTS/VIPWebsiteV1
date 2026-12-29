@@ -46,7 +46,7 @@ export default function Contact() {
   const socialLinks = [
     { icon: Facebook, href: "https://www.facebook.com/profile.php?id=61590056023375", label: "Facebook", color: "hover:text-[#1877F2]" },
     { icon: Twitter, href: "https://x.com/_VIP_NETWORKS", label: "X", color: "hover:text-[#1DA1F2]" },
-    { icon: Instagram, href: "https://www.instagram.com/_vip_networks/", label: "Instagram", color: "hover:text-[#E4405F]" },
+    { icon: Instagram, href: "https://www.instagram.com/vip_networks_?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw==", label: "Instagram", color: "hover:text-[#E4405F]" },
     { icon: Linkedin, href: "https://www.linkedin.com/in/vip-networks-07928a411/", label: "LinkedIn", color: "hover:text-[#0A66C2]" },
     { icon: MessageSquare, href: "https://wa.me/919326144739", label: "WhatsApp", color: "hover:text-[#25D366]" },
     { icon: BookOpen, href: "https://catalogue.vipnetworks.in/", label: "Catalogue", color: "hover:text-[#3b82f6]" },
