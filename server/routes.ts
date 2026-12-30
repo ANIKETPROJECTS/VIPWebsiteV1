@@ -1,6 +1,5 @@
 import type { Express } from "express";
 import type { Server } from "http";
-import { storage } from "./storage";
 import { api } from "@shared/routes";
 import { z } from "zod";
 import { sendContactNotification } from "./email";
@@ -13,17 +12,16 @@ export async function registerRoutes(
   app.post(api.contact.submit.path, async (req, res) => {
     try {
       const input = api.contact.submit.input.parse(req.body);
-      const message = await storage.createContactMessage(input);
       try {
         await sendContactNotification(input);
       } catch (emailError) {
-        console.error("Contact request was saved, but email delivery failed:", emailError);
+        console.error("Contact email delivery failed:", emailError);
         return res.status(502).json({
           message:
-            "Your request was saved, but we couldn't email our team. Please call +91 9326144739 or message us on WhatsApp.",
+            "We couldn't send your message. Please call +91 9326144739 or message us on WhatsApp.",
         });
       }
-      res.status(201).json(message);
+      res.status(201).json({ message: "Message sent" });
     } catch (err) {
       if (err instanceof z.ZodError) {
         return res.status(400).json({
