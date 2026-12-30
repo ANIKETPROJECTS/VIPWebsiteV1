@@ -10,7 +10,7 @@ module.exports = {
       env: {
         NODE_ENV: "production",
         PORT: 3017,
-        DATABASE_URL: "postgresql://postgres:password@helium/heliumdb?sslmode=disable",
+        DATABASE_URL: process.env.DATABASE_URL,
         SESSION_SECRET: "dFCXiABW39RrD2UwZZc/ZFg7IlPhoMsqbWIG1qa9BcTDUy9GgxmJvnrcrR0uS11aYQB7drAxeliEZeOT/uR+sg==",
         HOSTINGER_SMTP_PASSWORD: process.env.HOSTINGER_SMTP_PASSWORD,
       },
