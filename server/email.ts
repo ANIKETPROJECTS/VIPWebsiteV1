@@ -3,7 +3,7 @@ import type { InsertContactMessage } from "@shared/schema";
 
 const DEFAULT_SMTP_HOST = "smtp.hostinger.com";
 const DEFAULT_SMTP_PORT = 465;
-const DEFAULT_MAILBOX = "info@vipnetworks.in";
+const DEFAULT_MAILBOX = "vipul@vipnetworks.in";
 
 export async function sendContactNotification(
   contact: InsertContactMessage,

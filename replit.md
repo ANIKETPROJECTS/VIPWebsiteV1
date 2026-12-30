@@ -82,11 +82,11 @@ shared/           # Shared types and contracts
 
 - Run the `Start application` workflow, which executes `npm run dev`.
 - The Express server binds to `0.0.0.0:5000` and serves both the API and Vite frontend.
-- The contact form requires the project PostgreSQL database and the schema applied with `npm run db:push`.
+- The contact form sends email only and does not write to PostgreSQL.
 
 ## Contact form email
 
-- Contact requests are saved to PostgreSQL and then emailed to `info@vipnetworks.in` through Hostinger SMTP.
-- Set `HOSTINGER_SMTP_PASSWORD` to the password for the `info@vipnetworks.in` mailbox using Replit Secrets or the VPS environment configuration. Never commit this value.
-- The defaults are `smtp.hostinger.com`, port `465` with SSL, and `info@vipnetworks.in` as both sender and recipient. `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, and `CONTACT_EMAIL_TO` can override these defaults.
+- Contact requests are not stored in a database; they are emailed to `vipul@vipnetworks.in` through Hostinger SMTP.
+- Set `HOSTINGER_SMTP_PASSWORD` to the password for the `vipul@vipnetworks.in` mailbox using Replit Secrets or the VPS environment configuration. Never commit this value.
+- The defaults are `smtp.hostinger.com`, port `465` with SSL, and `vipul@vipnetworks.in` as both sender and recipient. `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, and `CONTACT_EMAIL_TO` can override these defaults.
 - Replies to notification emails go to the address entered by the person who submitted the form.
